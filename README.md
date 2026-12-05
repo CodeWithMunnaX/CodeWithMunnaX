@@ -53,11 +53,11 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 
 ### 📺 Latest on YouTube
 
-<!-- YOUTUBE:START -->- [Extract City Code in SQL: LEFT&lpar;&rpar; and RIGHT&lpar;&rpar; | SQL Interview Question #Shorts](https://www.youtube.com/shorts/6hAj64Ees8o)
+<!-- YOUTUBE:START -->- [FULL ANTI JOIN in SQL Explained with Animation | SQL Interview Question #Shorts](https://www.youtube.com/shorts/MPdJ9r0ZNvE)
+- [Extract City Code in SQL: LEFT&lpar;&rpar; and RIGHT&lpar;&rpar; | SQL Interview Question #Shorts](https://www.youtube.com/shorts/6hAj64Ees8o)
 - [11. SQL String Functions in Hindi | CONCAT, TRIM, REPLACE, LEN, LEFT, RIGHT, SUBSTRING | SQL Course](https://www.youtube.com/watch?v=Z2YmTul3UYQ)
 - [Clean Phone Numbers and Emails with REPLACE&lpar;&rpar; in SQL | SQL Interview Question #Shorts](https://www.youtube.com/shorts/KTaVkrGJbUA)
 - [WHERE vs HAVING in SQL | Difference with Example | SQL Interview Question #Shorts](https://www.youtube.com/shorts/ntQYbuahj90)
-- [Python String Indexing: x[-1] = ? | Negative Indexing Explained #Shorts](https://www.youtube.com/shorts/23j3JvTmEc0)
 <!-- YOUTUBE:END -->
 
 ➡️ [See all videos](https://www.youtube.com/@CodeWithMunnaX/videos)
