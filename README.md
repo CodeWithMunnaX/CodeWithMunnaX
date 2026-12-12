@@ -54,10 +54,10 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 ### 📺 Latest on YouTube
 
 <!-- YOUTUBE:START -->- [1 Loop Solves 5 Python Interview Questions | Digit Extraction with % and // #Shorts](https://www.youtube.com/shorts/EhK-3HmJAf8)
-- [12. SQL Date and Numeric Functions in Hindi | GETDATE, DATEPART, DATEADD, DATEDIFF | SQL Course](https://www.youtube.com/watch?v=dIASWMTKbis)
+- [SQL Date &amp; Numeric Functions in Hindi | GETDATE, DATEPART, DATEADD, DATEDIFF | Ep 12](https://www.youtube.com/watch?v=dIASWMTKbis)
 - [FULL ANTI JOIN in SQL Explained with Animation | SQL Interview Question #Shorts](https://www.youtube.com/shorts/MPdJ9r0ZNvE)
 - [Extract City Code in SQL: LEFT&lpar;&rpar; and RIGHT&lpar;&rpar; | SQL Interview Question #Shorts](https://www.youtube.com/shorts/6hAj64Ees8o)
-- [11. SQL String Functions in Hindi | CONCAT, TRIM, REPLACE, LEN, LEFT, RIGHT, SUBSTRING | SQL Course](https://www.youtube.com/watch?v=Z2YmTul3UYQ)
+- [SQL String Functions in Hindi | CONCAT, TRIM, REPLACE, LEN, LEFT, RIGHT, SUBSTRING | Ep 11](https://www.youtube.com/watch?v=Z2YmTul3UYQ)
 <!-- YOUTUBE:END -->
 
 ➡️ [See all videos](https://www.youtube.com/@CodeWithMunnaX/videos)
