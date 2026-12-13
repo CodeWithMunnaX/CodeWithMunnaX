@@ -15,7 +15,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=CodeWithMunnaX&label=Profile%20views&color=6366f1&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/CodeWithMunnaX?label=Followers&style=flat&color=8b3dff" alt="Followers" />
-  <img src="https://img.shields.io/youtube/channel/subscribers/UCr2O3k_PUWbJdDXc8pPCtZw?label=YouTube%20subscribers&style=flat&color=ff0033" alt="YouTube subscribers" />
 </p>
 
 ---
@@ -72,6 +71,7 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 | **[AutoScan AI](https://github.com/CodeWithMunnaX/AutoScan-AI-Automatic-Number-Plate-Recognition-ANPR-)** | Real-time number plate recognition from camera streams | Computer Vision |
 | **[Hospital Management System](https://github.com/CodeWithMunnaX/HMS)** | Multi-role HMS with AI scans, e-prescriptions, telehealth and billing | Full Stack · RBAC |
 | **[Rentroo](https://github.com/CodeWithMunnaX/rentroo-car-marketplace)** | Car rental marketplace across 25+ Indian cities | MERN |
+| **[StayNest](https://github.com/CodeWithMunnaX/staynest)** | Vacation-rental marketplace with live price map, bookings and wishlists | Next.js · Prisma · Tailwind |
 | **[ML Pipeline](https://github.com/CodeWithMunnaX/Machine-Learning-Pipeline)** | End-to-end MLOps: training, tracking and CI/CD deployment | Python · MLOps |
 | **[Python Data Science Mastery](https://github.com/CodeWithMunnaX/python-data-science-mastery)** | Projects and notes for Python, NumPy, Pandas and Matplotlib | Jupyter |
 
@@ -101,7 +101,7 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=CodeWithMunnaX&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=6366f1&icon_color=8b3dff&text_color=7d8590" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithMunnaX&layout=compact&langs_count=8&size_weight=0.4&count_weight=0.6&hide=html,css,shell,astro&theme=transparent&hide_border=true&title_color=6366f1&text_color=7d8590" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithMunnaX&layout=compact&langs_count=8&size_weight=0.4&count_weight=0.6&hide=html,css,shell,astro,mako,dockerfile&theme=transparent&hide_border=true&title_color=6366f1&text_color=7d8590" alt="Top languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=CodeWithMunnaX&theme=transparent&hide_border=true&ring=6366F1&fire=8B3DFF&currStreakLabel=6366F1&sideLabels=7d8590&dates=7d8590&currStreakNum=7d8590&sideNums=7d8590" alt="GitHub streak" />
