@@ -52,11 +52,11 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 
 ### 📺 Latest on YouTube
 
-<!-- YOUTUBE:START -->- [SQL NULL Functions &amp; CASE Statement in Hindi | IS NULL, ISNULL, COALESCE | Ep 13](https://www.youtube.com/watch?v=Fi9wxPvh_8I)
+<!-- YOUTUBE:START -->- [Why NULL = NULL Fails in SQL Server! ⚠️ IS NULL Explained #shorts](https://www.youtube.com/shorts/RXQiGZpSRss)
+- [SQL NULL Functions &amp; CASE Statement in Hindi | IS NULL, ISNULL, COALESCE | Ep 13](https://www.youtube.com/watch?v=Fi9wxPvh_8I)
 - [1 Loop Solves 5 Python Interview Questions | Digit Extraction with % and // #Shorts](https://www.youtube.com/shorts/EhK-3HmJAf8)
 - [SQL Date &amp; Numeric Functions in Hindi | GETDATE, DATEPART, DATEADD, DATEDIFF | Ep 12](https://www.youtube.com/watch?v=dIASWMTKbis)
 - [FULL ANTI JOIN in SQL Explained with Animation | SQL Interview Question #Shorts](https://www.youtube.com/shorts/MPdJ9r0ZNvE)
-- [Extract City Code in SQL: LEFT&lpar;&rpar; and RIGHT&lpar;&rpar; | SQL Interview Question #Shorts](https://www.youtube.com/shorts/6hAj64Ees8o)
 <!-- YOUTUBE:END -->
 
 ➡️ [See all videos](https://www.youtube.com/@CodeWithMunnaX/videos)
