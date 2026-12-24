@@ -52,11 +52,11 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 
 ### 📺 Latest on YouTube
 
-<!-- YOUTUBE:START -->- [SQL Window Functions in Hindi | ROW_NUMBER vs RANK vs DENSE_RANK | Ep 14](https://www.youtube.com/watch?v=TXHPps2cuNo)
+<!-- YOUTUBE:START -->- [GROUP BY vs OVER&lpar;&rpar; in SQL! 90% Confuse These in Interviews ⚠️ #shorts](https://www.youtube.com/shorts/nSoonu4T6SI)
+- [SQL Window Functions in Hindi | ROW_NUMBER vs RANK vs DENSE_RANK | Ep 14](https://www.youtube.com/watch?v=TXHPps2cuNo)
 - [575 or 328? 90% Fail SQL COUNT &amp; AVG Interview Trap! ⚠️ #shorts](https://www.youtube.com/shorts/DDgRGuy6uEE)
 - [Why NULL = NULL Fails in SQL Server! ⚠️ IS NULL Explained #shorts](https://www.youtube.com/shorts/RXQiGZpSRss)
 - [90% Fail SQL NULL Interviews &lpar;Hindi&rpar; | ISNULL, COALESCE, CASE | Ep 13](https://www.youtube.com/watch?v=Fi9wxPvh_8I)
-- [1 Loop Solves 5 Python Interview Questions | Digit Extraction with % and // #Shorts](https://www.youtube.com/shorts/EhK-3HmJAf8)
 <!-- YOUTUBE:END -->
 
 ➡️ [See all videos](https://www.youtube.com/@CodeWithMunnaX/videos)
