@@ -52,11 +52,11 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 
 ### 📺 Latest on YouTube
 
-<!-- YOUTUBE:START -->- [Zomato SQL Interview: 2nd Highest Order Per City! &lpar;ROW_NUMBER vs RANK vs DENSE_RANK&rpar; #shorts #sql](https://www.youtube.com/shorts/YuntO_jl6kQ)
+<!-- YOUTUBE:START -->- [99% Accuracy ML Model Fails in Real Life! Precision vs Recall Explained #shorts #datascience](https://www.youtube.com/shorts/19FO_GrV1Xk)
+- [Zomato SQL Interview: 2nd Highest Order Per City! &lpar;ROW_NUMBER vs RANK vs DENSE_RANK&rpar; #shorts #sql](https://www.youtube.com/shorts/YuntO_jl6kQ)
 - [GROUP BY vs OVER&lpar;&rpar; in SQL! 90% Confuse These in Interviews ⚠️ #shorts](https://www.youtube.com/shorts/nSoonu4T6SI)
 - [SQL Window Functions in Hindi | ROW_NUMBER vs RANK vs DENSE_RANK | Ep 14](https://www.youtube.com/watch?v=TXHPps2cuNo)
 - [575 or 328? 90% Fail SQL COUNT &amp; AVG Interview Trap! ⚠️ #shorts](https://www.youtube.com/shorts/DDgRGuy6uEE)
-- [Why NULL = NULL Fails in SQL Server! ⚠️ IS NULL Explained #shorts](https://www.youtube.com/shorts/RXQiGZpSRss)
 <!-- YOUTUBE:END -->
 
 ➡️ [See all videos](https://www.youtube.com/@CodeWithMunnaX/videos)
