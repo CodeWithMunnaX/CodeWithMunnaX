@@ -52,11 +52,11 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 
 ### 📺 Latest on YouTube
 
-<!-- YOUTUBE:START -->- [SQL LAG, LEAD, NTILE &amp; ROWS BETWEEN in Hindi | Running Total &amp; Window Functions | Ep 15](https://www.youtube.com/watch?v=eX-sBLWaaew)
+<!-- YOUTUBE:START -->- [Git Reset vs Git Revert: 3 Commits, 1 Revert, Kitne Bache? 😱 Git Interview Question #shorts](https://www.youtube.com/shorts/H3V6Nat7U9c)
+- [SQL LAG, LEAD, NTILE &amp; ROWS BETWEEN in Hindi | Running Total &amp; Window Functions | Ep 15](https://www.youtube.com/watch?v=eX-sBLWaaew)
 - [99% Accuracy ML Model Fails in Real Life! Precision vs Recall Explained #shorts #datascience](https://www.youtube.com/shorts/19FO_GrV1Xk)
 - [Zomato SQL Interview: 2nd Highest Order Per City! &lpar;ROW_NUMBER vs RANK vs DENSE_RANK&rpar; #shorts #sql](https://www.youtube.com/shorts/YuntO_jl6kQ)
 - [GROUP BY vs OVER&lpar;&rpar; in SQL! 90% Confuse These in Interviews ⚠️ #shorts](https://www.youtube.com/shorts/nSoonu4T6SI)
-- [SQL Window Functions in Hindi | ROW_NUMBER vs RANK vs DENSE_RANK | Ep 14](https://www.youtube.com/watch?v=TXHPps2cuNo)
 <!-- YOUTUBE:END -->
 
 ➡️ [See all videos](https://www.youtube.com/@CodeWithMunnaX/videos)
