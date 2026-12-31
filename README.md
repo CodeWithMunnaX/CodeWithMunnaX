@@ -52,11 +52,11 @@ Every course has notes, practice, AI mind maps of each lesson and a free certifi
 
 ### 📺 Latest on YouTube
 
-<!-- YOUTUBE:START -->- [SQL Subquery in Hindi: WHERE, SELECT ya FROM, Kahan Likhein? | Ep 16](https://www.youtube.com/watch?v=7oSbnVIuC-4)
+<!-- YOUTUBE:START -->- [AI Chatbot vs AI Agent: Same Request, Different Result! Why? 🤖 #shorts](https://www.youtube.com/shorts/lhONLiHT_vc)
+- [SQL Subqueries in Hindi | Scalar, WHERE, FROM &amp; SELECT Explained | Ep 16](https://www.youtube.com/watch?v=7oSbnVIuC-4)
 - [1 Docker Image, 3 Containers: File Kahan Save Hogi? 🏏 Docker Volume Explained #shorts #devops](https://www.youtube.com/shorts/vQGhv2TPhZA)
 - [Git Reset vs Git Revert: 3 Commits, 1 Revert, Kitne Bache? 😱 Git Interview Question #shorts](https://www.youtube.com/shorts/H3V6Nat7U9c)
 - [SQL LAG, LEAD, NTILE &amp; ROWS BETWEEN in Hindi | Running Total &amp; Window Functions | Ep 15](https://www.youtube.com/watch?v=eX-sBLWaaew)
-- [99% Accuracy ML Model Fails in Real Life! Precision vs Recall Explained #shorts #datascience](https://www.youtube.com/shorts/19FO_GrV1Xk)
 <!-- YOUTUBE:END -->
 
 ➡️ [See all videos](https://www.youtube.com/@CodeWithMunnaX/videos)
